@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marmitiza: a tua semana de marmitas, bem servida</title>
+<meta name="description" content="App em português para planear as marmitas da semana, juntar as compras numa só lista e cozinhar tudo de uma vez. Em desenvolvimento.">
+<meta name="theme-color" content="#1c3fa8">
+<link rel="canonical" href="https://{{dominio}}/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Marmitiza: a tua semana, bem servida">
+<meta property="og:description" content="Planeia as marmitas da semana, junta as compras numa só lista e cozinha tudo de uma vez.">
+<meta property="og:url" content="https://{{dominio}}/">
+<meta property="og:image" content="https://{{dominio}}/imagens/partilha.png">
+<link rel="icon" href="imagens/icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+<div class="abertura">
+  <header class="topo">
+    <a href="./" aria-label="Marmitiza, início"><img src="imagens/logo.svg" width="425" height="100" alt="Marmitiza"></a>
+    <nav aria-label="Principal"><a href="#como-funciona">Como funciona</a><a href="#estado">Estado</a><a href="#contacto">Contacto</a></nav>
+  </header>
+  <div class="entrada">
+    <h1>A tua semana, bem servida.</h1>
+    <p class="resumo">A Marmitiza é uma app em português para quem leva comida de casa. Escolhes as marmitas da semana, juntas as compras numa só lista e cozinhas tudo de uma vez.</p>
+    <p class="aviso">Está em desenvolvimento. Ainda não a encontras na App Store nem no Google Play.</p>
+    <a class="botao" href="#como-funciona">Ver como funciona</a>
+  </div>
+  <div class="painel">
+    <div class="parede" role="group" aria-label="Exemplo de cinco almoços, de segunda a sexta">
+        <button class="prato p1" type="button" data-pratos='[[0, &quot;Frango de limão com arroz e brócolos&quot;], [37, &quot;Rolo de carne de peru com cenoura e espinafres&quot;], [61, &quot;Arroz de peru com cenoura e ervilhas&quot;]]'><img src="imagens/prato-0.webp" width="520" height="520" alt=""><span class="placa"><b>Segunda</b> <span class="nome">Frango de limão com arroz e brócolos</span></span></button>
+        <button class="prato p2" type="button" data-pratos='[[2, &quot;Lentilhas estufadas com arroz integral&quot;], [38, &quot;Couscous de abóbora e grão&quot;], [74, &quot;Pimentos recheados com feijão e arroz&quot;]]'><img src="imagens/prato-2.webp" width="520" height="520" alt=""><span class="placa"><b>Terça</b> <span class="nome">Lentilhas estufadas com arroz integral</span></span></button>
+        <button class="prato p3" type="button" data-pratos='[[13, &quot;Pescada no forno com batata-doce e brócolos&quot;], [67, &quot;Salmão no forno com batata-doce&quot;], [14, &quot;Meia-desfeita de bacalhau com grão&quot;]]'><img src="imagens/prato-13.webp" width="520" height="520" alt=""><span class="placa"><b>Quarta</b> <span class="nome">Pescada no forno com batata-doce e brócolos</span></span></button>
+        <button class="prato p4" type="button" data-pratos='[[72, &quot;Empadão de lentilhas e batata&quot;], [57, &quot;Caril de frango com vegetais&quot;], [64, &quot;Almôndegas de peru com esparguete&quot;]]'><img src="imagens/prato-72.webp" width="520" height="520" alt=""><span class="placa"><b>Quinta</b> <span class="nome">Empadão de lentilhas e batata</span></span></button>
+        <button class="prato p5" type="button" data-pratos='[[40, &quot;Bacalhau à Gomes de Sá&quot;], [44, &quot;Bacalhau à lagareiro com batatinhas&quot;], [78, &quot;Fajitas de frango com pimentos&quot;]]'><img src="imagens/prato-40.webp" width="520" height="520" alt=""><span class="placa"><b>Sexta</b> <span class="nome">Bacalhau à Gomes de Sá</span></span></button>
+        <i class="az a1"></i>
+        <i class="az a2 b"></i>
+        <i class="az a3 b"></i>
+        <i class="az a4"></i>
+        <i class="az a5 b"></i>
+        <i class="az a6"></i>
+        <i class="az a7"></i>
+        <i class="az a8 b"></i>
+        <i class="az a9"></i>
+        <i class="az a10 b"></i>
+        <i class="az a11 b"></i>
+        <i class="az a12"></i>
+        <i class="az a13 b"></i>
+        <i class="az a14"></i>
+        <i class="az a15"></i>
+        <i class="az a16 b"></i>
+    </div>
+    <p class="dica">Toca num prato para o trocar, como na app.</p>
+    <p class="so-leitor" aria-live="polite" id="anuncio"></p>
+  </div>
+</div>
+
+<main id="conteudo">
+  <section id="como-funciona" class="passos">
+    <h2>Do plano à caixa, em três passos</h2>
+    <ol>
+      <li><div class="texto"><h3>Escolhe</h3><p>Diz para quantas pessoas é, o que não comes e, se quiseres, a tua meta de calorias. A app propõe os pratos e tu trocas os que não te apetecem.</p></div><img src="imagens/ecra-inicio.webp" width="640" height="1385" loading="lazy" alt="Ecrã inicial da app, com a meta do dia e as refeições planeadas"></li>
+      <li><div class="texto"><h3>Compra</h3><p>Os ingredientes de todas as refeições ficam somados numa só lista. Podes enviá-la a quem vai às compras.</p></div><img src="imagens/ecra-compras.webp" width="640" height="1385" loading="lazy" alt="Ecrã de compras, com os ingredientes da semana numa só lista"></li>
+      <li><div class="texto"><h3>Cozinha</h3><p>Segue os passos de todas as receitas numa só sessão e fica com as marmitas prontas. As que congelam bem estão assinaladas.</p></div><img src="imagens/ecra-cozinha.webp" width="640" height="1385" loading="lazy" alt="Ecrã do dia de cozinha, com a sessão de preparação da semana"></li>
+    </ol>
+    <p class="nota">Ecrãs reais do protótipo, com dados de exemplo.</p>
+  </section>
+
+  <section class="receitas">
+    <h2>Cem receitas, muitas que já conheces</h2>
+    <p class="nomes">Bacalhau à Gomes de Sá, arroz de frango no forno, empadão de lentilhas, massa à bolonhesa de vaca, caldo verde, pataniscas de bacalhau no forno, caril de tofu, rancho vegetariano de grão e couve, pescada estufada com ervilhas.</p>
+    <p>São 61 almoços e jantares, 17 pequenos-almoços, 12 lanches e 10 sopas. Podes também juntar receitas tuas.</p>
+  </section>
+
+  <section id="estado" class="estado">
+    <h2>Em que ponto está</h2>
+    <p class="abre">A Marmitiza é um protótipo funcional. Preferimos dizer-te já o que faz e o que ainda falta.</p>
+    <div class="colunas">
+      <div><h3>Já funciona</h3><ul><li>Plano da semana com pratos que podes trocar</li><li>Preferências vegetariana e vegan, e ingredientes a evitar</li><li>Lista de compras somada</li><li>Preparação passo a passo e gestão do congelador</li><li>Uso sem conta, com os dados guardados no teu aparelho</li></ul></div>
+      <div><h3>Falta fazer</h3><ul><li>Revisão dos valores nutricionais por um nutricionista</li><li>Testes com pessoas no dia a dia</li><li>Contas para usar em vários aparelhos</li><li>Publicação para iPhone e Android</li></ul></div>
+      <div><h3>Bom saber</h3><ul><li>Não é uma consulta de nutrição nem substitui um profissional de saúde</li><li>Não está ligada aos supermercados: os preços que mostra são exemplos</li><li>As fotografias dos pratos são ilustrações geradas por IA</li></ul></div>
+    </div>
+    <p class="planos">Está previsto um plano grátis e um plano Premium por assinatura, com mais dias, mais pessoas e mais ajuda na cozinha. Os preços ainda não estão fechados.</p>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Queres experimentar ou tens uma pergunta?</h2>
+    <p>{{frase_contacto}}</p>
+  </section>
+</main>
+<footer>
+  <p>A Marmitiza é um projeto de {{titular}}, em Portugal.</p>
+  <p><a href="privacidade.html">Privacidade</a></p>
+</footer>
+<script src="pagina.js" defer></script>
+</body>
+</html>
