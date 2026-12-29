@@ -1,7 +1,7 @@
 # Site da Marmitiza
 
 Site de uma página da app Marmitiza, estático e sem cookies.
-No ar em https://reinaldoccirilo.github.io/marmitiza-site/
+No ar em https://marmitiza.github.io/
 
 ## Alterar e publicar
 1. Edita os ficheiros em `fonte/` ou os dados em `dados.json`. Nunca edites `docs/`: é apagada e refeita.
